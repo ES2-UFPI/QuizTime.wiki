@@ -4,6 +4,7 @@ O projeto será construído em uma arquitetura baseada em camadas por tornar mai
 
 FOTAO
 
+![Camadas](https://github.com/ES2-UFPI/QuizTime/blob/main/Camadas.png)
 # Detalhamento dos módulos 
 
 ## Camada de apresentação #
