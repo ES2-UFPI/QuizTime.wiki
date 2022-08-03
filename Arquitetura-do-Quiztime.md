@@ -42,6 +42,12 @@ cliente        eRuby       html, ruby
 API            ruby on rails  ruby
 bando de dados postgresql  sql
 
+|             | Tecnologia  |  Linguagem  |
+| ----------- | ------------------- | ------------------- |
+|  Cliente |  eRuby |  html, ruby |
+|  API |  ruby on rails |  ruby |
+|  banco de dados |  postgresql |  sql |
+
 Outras tecnologias e serviços que iremos utilizar para desenvolver e implantar:
 * Visual Studio Code: editor de código-fonte;
 
