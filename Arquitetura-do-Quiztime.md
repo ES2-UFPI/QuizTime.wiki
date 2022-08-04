@@ -44,6 +44,9 @@ O banco de dados da aplicação será o banco postgresql. O banco será hospedad
 <br><br>
 ![](https://github.com/ES2-UFPI/QuizTime/blob/main/.images_wiki/Diagrama%20sem%20nome.drawio(1).png)
 <br><br>
+A aplicação Web (cliente) se comunicará com o servidor através de requisições usando HTTP Verbs (GET, PUT, POST, UPDATE, DELETE). 
+<br> O servidor hospedará a aplicação como um serviço RESTful, no qual se comunicará com o banco de dados (localizado no mesmo servidor) afim de fazer modificações ou obter informações dos dados requeridos pelo cliente e intermediado pelo Rails.
+<br>
 
 
 # Definição tecnológica 
