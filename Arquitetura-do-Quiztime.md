@@ -68,6 +68,10 @@ bando de dados postgresql  sql
 Outras tecnologias e serviços que iremos utilizar para desenvolver e implantar:
 * Visual Studio Code: editor de código-fonte;
 
+Links:
+Product BackLog
+https://docs.google.com/spreadsheets/d/1zEpkPoDKH3QRaBmZtF1maegpYPCQsA9GYrj4pgSzWHI/edit?usp=sharing
+
 
 
 
