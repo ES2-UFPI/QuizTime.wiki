@@ -5,4 +5,6 @@ Welcome to the QuizTime wiki!
 [Product Backlog](https://docs.google.com/spreadsheets/d/1zEpkPoDKH3QRaBmZtF1maegpYPCQsA9GYrj4pgSzWHI/edit?usp=sharing)
 
 # Tutoriais
-* [PostgresSQL - Samuel Borges](https://drive.google.com/file/d/1HaUUOzrfP4dfQPGl6ECIP1dzCLWeYcCv/view?usp=sharing)
+## Samuel Borges
+* [PostgresSQL](https://drive.google.com/file/d/1HaUUOzrfP4dfQPGl6ECIP1dzCLWeYcCv/view?usp=sharing)
+* [Passo-a-Passo]https://drive.google.com/file/d/1cbAUe4AkCyE6D4kAVLGtnaTODB149wp6/view?usp=sharing
