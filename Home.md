@@ -7,4 +7,4 @@ Welcome to the QuizTime wiki!
 # Tutoriais
 ## Samuel Borges
 * [PostgresSQL](https://drive.google.com/file/d/1HaUUOzrfP4dfQPGl6ECIP1dzCLWeYcCv/view?usp=sharing)
-* [Passo-a-Passo]https://drive.google.com/file/d/1cbAUe4AkCyE6D4kAVLGtnaTODB149wp6/view?usp=sharing
+* [Passo-a-Passo](https://drive.google.com/file/d/1cbAUe4AkCyE6D4kAVLGtnaTODB149wp6/view?usp=sharing)
