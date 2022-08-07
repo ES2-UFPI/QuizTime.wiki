@@ -10,3 +10,5 @@ Welcome to the QuizTime wiki!
 * [Passo-a-Passo](https://drive.google.com/file/d/1cbAUe4AkCyE6D4kAVLGtnaTODB149wp6/view?usp=sharing)
 ## Lucas William
 * [Hello World Rails](https://drive.google.com/file/d/1xINAm0UQvi3ZjTVZfuZGr8ptt2QL2hKX/view?usp=sharing)
+## Alison Luiz
+* [Instalação de gems](https://drive.google.com/file/d/1lrEZOzSfSAJzxNUMxM-4pgJZxRLwXmQU/view?usp=sharing)
