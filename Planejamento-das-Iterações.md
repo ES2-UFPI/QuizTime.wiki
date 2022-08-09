@@ -12,7 +12,7 @@
 | Data de termino| 23/08/2022 |
 | Total de Pontos| --------- |
 | Duração | 14 dias |
-| Líder | --------- |
+| Líder | Samuel Santos Araujo Borges |
 
 ###  Papéis
 | Papel | Nome |
