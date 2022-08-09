@@ -12,7 +12,7 @@
 | Data de termino| 23/08/2022 |
 | Total de Pontos| --------- |
 | Duração | 14 dias |
-| Líder | Samuel Santos Araujo Borges(https://github.com/SSantos425) |
+| Líder | [Samuel Santos Araujo Borges](https://github.com/SSantos425) |
 
 ###  Papéis
 | Papel | Nome |
