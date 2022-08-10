@@ -4,6 +4,8 @@ Welcome to the QuizTime wiki!
 
 [Product Backlog](https://docs.google.com/spreadsheets/d/1zEpkPoDKH3QRaBmZtF1maegpYPCQsA9GYrj4pgSzWHI/edit?usp=sharing)
 
+[Especificação de Requisitos](https://docs.google.com/document/d/1wLPiTtqSPCGNoysfnLizFnd1-e3xo02T5x9-WFuJ0yk/edit?usp=drivesdk)
+
 # Tutoriais
 ## Samuel Borges
 * [PostgresSQL](https://drive.google.com/file/d/1HaUUOzrfP4dfQPGl6ECIP1dzCLWeYcCv/view?usp=sharing)
