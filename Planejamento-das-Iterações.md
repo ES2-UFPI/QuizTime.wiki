@@ -27,3 +27,8 @@
 
 |Item do PB | Atividade | Issue | Pontos | Responsável | Finalizado|
 | ----------- | ------------------- | ------------------- | ------------- | ------------ | ------------| 
+| 1 - Conta | Login com devise | [#9](https://github.com/ES2-UFPI/QuizTime/issues/9) | | Samuel Borges | | 
+| 2 - Conta | Estilização do Login | [#10](https://github.com/ES2-UFPI/QuizTime/issues/10) | | Lucas William | | 
+| 3 - Conta | Criação da Home Page | [#11](https://github.com/ES2-UFPI/QuizTime/issues/11) | | Gabriel Rodrigues | | 
+| 4 - Professor | CRUD Professor | [#2](https://github.com/ES2-UFPI/QuizTime/issues/2) | | Alison Luiz | | 
+| 5 - Aluno | CRUD Aluno | [#1](https://github.com/ES2-UFPI/QuizTime/issues/1) | | Rodrigo Borges | | 
