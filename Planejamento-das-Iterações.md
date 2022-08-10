@@ -17,6 +17,11 @@
 ###  Papéis
 | Papel | Nome |
 | ----------- | -------------------|
+| Desenvolvedor e avaliador | Lucas William | 
+| Desenvolvedor e avaliador | Samuel Borges | 
+| Desenvolvedor e avaliador | Gabriel Rodrigues | 
+| Desenvolvedor e avaliador | Alison Luiz | 
+| Desenvolvedor e avaliador | Rodrigo Borges | 
 
 ### História planejada do sprint
 
