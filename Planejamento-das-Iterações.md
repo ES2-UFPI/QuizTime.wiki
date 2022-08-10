@@ -1,8 +1,8 @@
 ### Histórico de Revisões do Documento
 
 |  Data  |  Versão  | Descrição | Autor|
-| 09/08/2022 | 0.1 | Sprint 1: Planejamento | Samuel Borges |
 | ----------- | ------------------- | ------------------- | ------------- |
+| 09/08/2022 | 0.1 | Sprint 1: Planejamento | Samuel Borges |
 
 ### 1ª Iteração
 
