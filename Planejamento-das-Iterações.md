@@ -10,7 +10,7 @@
 | ----------- | -------------------|
 | Data de Início | 09/08/2022 |
 | Data de termino| 23/08/2022 |
-| Total de Pontos| --------- |
+| Total de Pontos| 17 |
 | Duração | 14 dias |
 | Líder | [Samuel Santos Araujo Borges](https://github.com/SSantos425) |
 
@@ -45,9 +45,13 @@
 ### Sprint Review
 ---
 #### Planejado
-* ...
+* Login com devise.
+* Estilização do login.
+* Criação da home page.
+* Crud do professor.
+* Crud do aluno.
 #### Implementado
-* ...
+* Todas as funcionalidades planejadas foram implementadas.
 
 ### Sprint Retrospective
 ---
