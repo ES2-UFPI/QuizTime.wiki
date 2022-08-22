@@ -27,11 +27,11 @@
 
 |Item do PB | Atividade | Issue | Pontos | Responsável | Finalizado|
 | ----------- | ------------------- | ------------------- | ------------- | ------------ | ------------| 
-| 1 - Conta | Login com devise | [#9](https://github.com/ES2-UFPI/QuizTime/issues/9) | 5 | Samuel Borges | | 
-| 2 - Conta | Estilização do Login | [#10](https://github.com/ES2-UFPI/QuizTime/issues/10) | 3 | Lucas William | | 
-| 3 - Conta | Criação da Home Page | [#11](https://github.com/ES2-UFPI/QuizTime/issues/11) | 3 | Gabriel Rodrigues | | 
-| 4 - Professor | CRUD Professor | [#2](https://github.com/ES2-UFPI/QuizTime/issues/2) | 3 | Alison Luiz | | 
-| 5 - Aluno | CRUD Aluno | [#1](https://github.com/ES2-UFPI/QuizTime/issues/1) | 3 | Rodrigo Borges | | 
+| 1 - Conta | Login com devise | [#9](https://github.com/ES2-UFPI/QuizTime/issues/9) | 5 | Samuel Borges |Sim| 
+| 2 - Conta | Estilização do Login | [#10](https://github.com/ES2-UFPI/QuizTime/issues/10) | 3 | Lucas William |Sim| 
+| 3 - Conta | Criação da Home Page | [#11](https://github.com/ES2-UFPI/QuizTime/issues/11) | 3 | Gabriel Rodrigues |Sim| 
+| 4 - Professor | CRUD Professor | [#2](https://github.com/ES2-UFPI/QuizTime/issues/2) | 3 | Alison Luiz |Sim| 
+| 5 - Aluno | CRUD Aluno | [#1](https://github.com/ES2-UFPI/QuizTime/issues/1) | 3 | Rodrigo Borges |Sim| 
 
 ### Avaliação do Desempenho
 |Membro | desempenho | Avaliação | 
