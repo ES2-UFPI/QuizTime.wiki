@@ -34,13 +34,13 @@
 | 5 - Aluno | CRUD Aluno | [#1](https://github.com/ES2-UFPI/QuizTime/issues/1) | 3 | Rodrigo Borges |Sim| 
 
 ### Avaliação do Desempenho
-|Membro | desempenho | Avaliação | 
-| ----------- | ------------------- | ------------------- | 
-| ... | ... | ... | 
-| ... | ... | ... | 
-| ... | ... | ... | 
-| ... | ... | ... | 
-| ... | ... | ... | 
+|Membro | Avaliação | 
+| ----------- | ------------------- | 
+| Lucas William | 1 | 
+| Samuel Borges | 1 | 
+| Gabriel Rodrigues | 1 | 
+| Alison Luiz | 1 | 
+| Rodrigo Borges | 1 | 
 
 ### Sprint Review
 ---
