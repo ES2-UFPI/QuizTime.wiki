@@ -56,9 +56,16 @@
 ### Sprint Retrospective
 ---
 #### Problemas
-* ...
+* 
+*
+*
+*
 #### Ações
-* ...
+* 
+*
+*
+*
+*
 ---
 ### 2º Iteração
 ...
