@@ -57,12 +57,12 @@
 ---
 #### Problemas
 * Alguns membros da equipe tiveram problemas em configurar o ambiente para executar a aplicação.
-*
+* Projeto feito inicialmente com sqlite.
 *
 *
 #### Ações
 * Ajudar na configuração do ambiente para executar a aplicação.
-*
+* Migrar o banco de dados do projeto para o postgresql.
 *
 *
 *
