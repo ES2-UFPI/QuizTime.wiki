@@ -56,12 +56,12 @@
 ### Sprint Retrospective
 ---
 #### Problemas
-* 
+* Alguns membros da equipe tiveram problemas em configurar o ambiente para executar a aplicação.
 *
 *
 *
 #### Ações
-* 
+* Ajudar na configuração do ambiente para executar a aplicação.
 *
 *
 *
