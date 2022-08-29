@@ -69,7 +69,6 @@
 
 ### Histórico de Revisões do documento
 | Data | Versão | Descrição | Ator | 
-| ----------- | ------------------- | 
 | 2022-08-28 | 0.2 | Planejamento da Sprint 2 | Gabriel R. & Allinson |
 
 ---
