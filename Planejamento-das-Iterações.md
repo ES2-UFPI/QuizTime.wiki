@@ -57,15 +57,13 @@
 ---
 #### Problemas
 * Alguns membros da equipe tiveram problemas em configurar o ambiente para executar a aplicação.
-* Projeto feito inicialmente com sqlite.
-*
-*
+* Primeira iteração tivemos pouca visão do que seria possível completar no período proposto, visto poucos tinham conhecimento da tecnologia usada
+* 
+
 #### Ações
 * Ajudar na configuração do ambiente para executar a aplicação.
-* Migrar o banco de dados do projeto para o postgresql.
-*
-*
-*
+* Estudamos a tecnologia e conseguimos maior noção do que pode ser completado durante um ciclo de iteração da sprint.
+
 ---
 ### 2º Iteração
 ...
