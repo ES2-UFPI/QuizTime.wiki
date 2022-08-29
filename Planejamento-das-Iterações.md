@@ -68,8 +68,9 @@
 * Planejar selecionar atividades que sejam mais independentes do product backlog, icrementando ciclo após ciclo as funcionalidades, para dessa forma aumentar a produtividade dos desenvolvedores durante o projeto.
 
 ### Histórico de Revisões do documento
-| Data | Versão | Descrição | Ator | 
-| 2022-08-28 | 0.2 | Planejamento da Sprint 2 | Gabriel R. & Allinson |
+| Data| Versão | Descrição | Ator |
+|------------|--------|-----------------------|------------------------|
+| 2022/08/28 | 0.2    | Planejamento Sprint 2 | Gabriel R. & Alison L. |
 
 ---
 ### 2º Iteração
