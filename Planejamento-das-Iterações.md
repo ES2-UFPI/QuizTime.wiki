@@ -59,11 +59,13 @@
 * Alguns membros da equipe tiveram problemas em configurar o ambiente para executar a aplicação.
 * Primeira iteração tivemos pouca visão do que seria possível completar no período proposto, visto poucos do grupo tinham conhecimento da tecnologia usada.
 * Foram escolhidas atividades básicas para conseguir dominar a tecnologia usada o que acabou em um protótipo ao final da sprint que não apresenta funcionalidades satisfatórias para o cliente(Product Owner).
+* Problemas de atividades dependentes de atividades de outros desenvolvedores, o que causou desenvolvedores ociosos durante a sprint.
 
 #### Ações
 * Ajudar na configuração do ambiente para executar a aplicação.
 * Estudamos a tecnologia e conseguimos maior noção do que pode ser completado durante um ciclo de iteração da sprint.
 * Para iterações futuras serão selecionados items do product backlog que resultem em um protótipo mais representativo das funcionalidades da aplicação final.
+* Planejar selecionar atividades que sejam mais independentes do product backlog, icrementando ciclo após ciclo as funcionalidades, para dessa forma aumentar a produtividade dos desenvolvedores durante o projeto.
 
 ---
 ### 2º Iteração
