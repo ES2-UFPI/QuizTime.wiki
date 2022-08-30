@@ -73,8 +73,45 @@
 | 2022/08/28 | 0.2    | Planejamento Sprint 2 | Gabriel R. & Alison L. |
 
 ---
-### 2º Iteração
-...
+### 2ª Iteração
+
+| Descrição | Valor |
+| ----------- | -------------------|
+| Data de Início | 01/09/2022 |
+| Data de termino| 14/09/2022 |
+| Total de Pontos| 17 |
+| Duração | 14 dias |
+| Líder | [Gabriel Rodrigues de Sousa](https://github.com/meloneng) |
+
+###  Papéis
+| Papel | Nome |
+| ----------- | -------------------|
+| Desenvolvedor e avaliador | Lucas William | 
+| Desenvolvedor e avaliador | Samuel Borges | 
+| Desenvolvedor e avaliador | Gabriel Rodrigues | 
+| Desenvolvedor e avaliador | Alison Luiz | 
+| Desenvolvedor e avaliador | Rodrigo Borges | 
+
+### História planejada do sprint
+
+|Item do PB | Atividade | Issue | Pontos | Responsável | Finalizado|
+| ----------- | ------------------- | ------------------- | ------------- | ------------ | ------------| 
+|  |  |  |  |  || 
+| |  |  |  | || 
+|  |  |  | || 
+|  |  |  |  |  || 
+|  |  | |  |  || 
+
+### Avaliação do Desempenho
+|Membro | Avaliação | 
+| ----------- | ------------------- | 
+| Lucas William |  | 
+| Samuel Borges |  | 
+| Gabriel Rodrigues |  | 
+| Alison Luiz |  | 
+| Rodrigo Borges |  | 
+
+### Sprint Review
 ---
 ### 3º Iteração
 ...
