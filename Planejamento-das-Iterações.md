@@ -96,7 +96,7 @@
 
 |Item do PB | Atividade | Issue | Pontos | Responsável | Finalizado|
 | ----------- | ------------------- | ------------------- | ------------- | ------------ | ------------| 
-| 1 - Questões | criar questões, resposta e layout | [#9](https://github.com/ES2-UFPI/QuizTime/issues/9) | 5 | Samuel Borges |Sim|
+| 1 - Questões | criar questões, resposta e layout | [#18](https://github.com/ES2-UFPI/QuizTime/issues/18) | 5 | Samuel Borges |Sim|
 | 2 - Simulados| Criar simulados por assuntos  |  |  | || 
 | 3 - Home Page | Modificar layout da Home Page |  | || 
 | 4 - Simulados | Links para simulados |  |  |  || 
