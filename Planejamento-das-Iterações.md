@@ -96,11 +96,18 @@
 
 |Item do PB | Atividade | Issue | Pontos | Responsável | Finalizado|
 | ----------- | ------------------- | ------------------- | ------------- | ------------ | ------------| 
-|  |  |  |  |  || 
-| |  |  |  | || 
-|  |  |  | || 
-|  |  |  |  |  || 
-|  |  | |  |  || 
+| 1 - Questões | criar questões, resposta e layout | [#9](https://github.com/ES2-UFPI/QuizTime/issues/9) | 5 | Samuel Borges |Sim|
+| 2 - Simulados| Criar simulados por assuntos  |  |  | || 
+| 3 - Home Page | Modificar layout da Home Page |  | || 
+| 4 - Simulados | Links para simulados |  |  |  || 
+| 5 - Home Page | login para professor e para Aluno | |  |  ||
+| 6 - Questões | otimizar layout de questões por assunto | |  |  || 
+| 7 - Questões | validação de aluno e professor | |  |  || 
+| 8 - Questões | Testes com RSPEC | |  |  || 
+| 9 - Home Page | visualizar respostas apenas quando autenticado | |  |  || 
+| 10 - Database | Implementar um seed para preencher o banco de dados | |  |  ||
+| 11 - Professor | Otimizar Layout do professor | |  |  ||
+| 12 - Professor | Mostrar simulador disponíveis  | |  |  || 
 
 ### Avaliação do Desempenho
 |Membro | Avaliação | 
