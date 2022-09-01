@@ -79,7 +79,7 @@
 | ----------- | -------------------|
 | Data de Início | 01/09/2022 |
 | Data de termino| 14/09/2022 |
-| Total de Pontos| 17 |
+| Total de Pontos| 54 |
 | Duração | 14 dias |
 | Líder | [Gabriel Rodrigues de Sousa](https://github.com/meloneng) |
 
