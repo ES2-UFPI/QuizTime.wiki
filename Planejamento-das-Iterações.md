@@ -97,11 +97,11 @@
 |Item do PB | Atividade | Issue | Pontos | Responsável | Finalizado|
 | ----------- | ------------------- | ------------------- | ------------- | ------------ | ------------| 
 | 1 - Questões | criar questões, resposta e layout | [#18](https://github.com/ES2-UFPI/QuizTime/issues/18) | 5 | Samuel Borges |Sim|
-| 2 - Simulados| Criar simulados por assuntos  |  |  | || 
-| 3 - Home Page | Modificar layout da Home Page |  | || 
-| 4 - Simulados | Links para simulados |  |  |  || 
-| 5 - Home Page | login para professor e para Aluno | |  |  ||
-| 6 - Questões | otimizar layout de questões por assunto | |  |  || 
+| 2 - Simulados| Criar simulados por assuntos  | [#19](https://github.com/ES2-UFPI/QuizTime/issues/19) | ? | ? | ? | 
+| 3 - Home Page | Modificar layout da Home Page | [#20](https://github.com/ES2-UFPI/QuizTime/issues/20) | || 
+| 4 - Simulados | Links para simulados | [#20](https://github.com/ES2-UFPI/QuizTime/issues/21) |  |  || 
+| 5 - Home Page | login para professor e para Aluno | [#20](https://github.com/ES2-UFPI/QuizTime/issues/22) |  |  ||
+| 6 - Questões | otimizar layout de questões por assunto | [#20](https://github.com/ES2-UFPI/QuizTime/issues/23) |  |  || 
 | 7 - Questões | validação de aluno e professor | |  |  || 
 | 8 - Questões | Testes com RSPEC | |  |  || 
 | 9 - Home Page | visualizar respostas apenas quando autenticado | |  |  || 
