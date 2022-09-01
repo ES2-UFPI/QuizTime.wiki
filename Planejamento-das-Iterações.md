@@ -102,12 +102,12 @@
 | 9 - Simulados | Links para simulados | [#21](https://github.com/ES2-UFPI/QuizTime/issues/21) | 2 | ? | ? | 
 | 16 - Home Page | Acesso para professor e para Aluno | [#22](https://github.com/ES2-UFPI/QuizTime/issues/22) | 8 | ? | ? |
 | 20 - Questões | otimizar layout de questões por assunto | [#23](https://github.com/ES2-UFPI/QuizTime/issues/23) | 5 | ? | ? | 
-| 7 - Questões | validação de aluno e professor | |  |  || 
-| 8 - Questões | Testes com RSPEC | |  |  || 
-| 9 - Home Page | visualizar respostas apenas quando autenticado | |  |  || 
-| 10 - Database | Implementar um seed para preencher o banco de dados | |  |  ||
-| 11 - Professor | Otimizar Layout do professor | |  |  ||
-| 12 - Professor | Mostrar simulador disponíveis  | |  |  || 
+| 7 - Questões | validação de aluno e professor | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  3 | ? | ? | 
+| 8 - Questões | Testes com RSPEC | [#25](https://github.com/ES2-UFPI/QuizTime/issues/25) | 1 | ? | ? | 
+| 9 - Home Page | visualizar respostas apenas quando autenticado | [#26](https://github.com/ES2-UFPI/QuizTime/issues/26) | 4 | ? | ? | 
+| 10 - Database | Implementar um seed para preencher o banco de dados | [#27](https://github.com/ES2-UFPI/QuizTime/issues/27) | 7 | ? | ? |
+| 11 - Professor | Otimizar Layout do professor | [#28](https://github.com/ES2-UFPI/QuizTime/issues/28) | 7 | ? | ? |
+| 12 - Professor | Mostrar simulador disponíveis  | [#29](https://github.com/ES2-UFPI/QuizTime/issues/29) | 4 | ? | ? | 
 
 ### Avaliação do Desempenho
 |Membro | Avaliação | 
