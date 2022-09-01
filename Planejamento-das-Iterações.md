@@ -103,7 +103,7 @@
 | 16 - Home Page | Acesso para professor e para Aluno | [#22](https://github.com/ES2-UFPI/QuizTime/issues/22) | 8 | ? | Não |
 | 20 - Questões | otimizar layout de questões por assunto | [#23](https://github.com/ES2-UFPI/QuizTime/issues/23) | 5 | ? | Não | 
 | 7 - Questões | validação de aluno e professor | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  3 | ? | Não | 
-| 8 - Questões | Testes com RSPEC | [#25](https://github.com/ES2-UFPI/QuizTime/issues/25) | 1 | ? | Não | 
+| 8 - Questões | Testes com RSPEC | [#25](https://github.com/ES2-UFPI/QuizTime/issues/25) | 1 | Lucas William  | Não | 
 | 9 - Home Page | visualizar respostas apenas quando autenticado | [#26](https://github.com/ES2-UFPI/QuizTime/issues/26) | 4 | ? | Não | 
 | 10 - Database | Implementar um seed para preencher o banco de dados | [#27](https://github.com/ES2-UFPI/QuizTime/issues/27) | 7 | ? | Não |
 | 11 - Professor | Otimizar Layout do professor | [#28](https://github.com/ES2-UFPI/QuizTime/issues/28) | 7 | ? | Não |
