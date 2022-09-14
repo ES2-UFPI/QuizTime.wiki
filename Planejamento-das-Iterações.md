@@ -96,19 +96,19 @@
 
 |Item do PB | Atividade | Issue | Pontos | Responsável | Finalizado|
 | ----------- | ------------------- | ------------------- | ------------- | ------------ | ------------| 
-| 8 - Questões | criar questões, resposta e layout | [#18](https://github.com/ES2-UFPI/QuizTime/issues/18) | 1 | Samuel Borges |Não|
-| 9 - Simulados| Criar simulados por assuntos  | [#19](https://github.com/ES2-UFPI/QuizTime/issues/19) | 2 | Alison Luiz | Não | 
+| 8 - Questões | criar questões, resposta e layout | [#18](https://github.com/ES2-UFPI/QuizTime/issues/18) | 1 | Samuel Borges |Sim|
+| 9 - Simulados| Criar simulados por assuntos  | [#19](https://github.com/ES2-UFPI/QuizTime/issues/19) | 2 | Alison Luiz | Sim | 
 | 15 - Home Page | Modificar layout da Home Page | [#20](https://github.com/ES2-UFPI/QuizTime/issues/20)| 10 | ? | Não | 
-| 9 - Simulados | Links para simulados | [#21](https://github.com/ES2-UFPI/QuizTime/issues/21) | 2 | ? | Não | 
-| 16 - Home Page | Acesso para professor e para Aluno | [#22](https://github.com/ES2-UFPI/QuizTime/issues/22) | 8 | ? | Não |
-| 20 - Questões | otimizar layout de questões por assunto | [#23](https://github.com/ES2-UFPI/QuizTime/issues/23) | 5 | Gabriel Sousa | Não | 
+| 9 - Simulados | Links para simulados | [#21](https://github.com/ES2-UFPI/QuizTime/issues/21) | 2 | Samuel Borges | Sim | 
+| 16 - Home Page | Acesso para professor e para Aluno | [#22](https://github.com/ES2-UFPI/QuizTime/issues/22) | 8 | Gabriel Sousa | Sim |
+| 20 - Questões | otimizar layout de questões por assunto | [#23](https://github.com/ES2-UFPI/QuizTime/issues/23) | 5 | Gabriel Sousa | Sim | 
 | 7 - Questões | validação de aluno e professor | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  3 | ? | Não | 
-| 8 - Questões | Testes com RSPEC | [#25](https://github.com/ES2-UFPI/QuizTime/issues/25) | 1 | Lucas William  | Não | 
+| 8 - Questões | Testes com RSPEC | [#25](https://github.com/ES2-UFPI/QuizTime/issues/25) | 1 | Lucas William  | Sim | 
 | 9 - Home Page | visualizar respostas apenas quando autenticado | [#26](https://github.com/ES2-UFPI/QuizTime/issues/26) | 4 | ? | Não | 
 | 10 - Database | Implementar um seed para preencher o banco de dados | [#27](https://github.com/ES2-UFPI/QuizTime/issues/27) | 7 | ? | Não |
 | 11 - Professor | Otimizar Layout do professor | [#28](https://github.com/ES2-UFPI/QuizTime/issues/28) | 7 | ? | Não |
-| 12 - Professor | Mostrar simulador disponíveis  | [#29](https://github.com/ES2-UFPI/QuizTime/issues/29) | 4 | Rodrigo Borges | Não | 
-| 8 - Integração Continua | Integração continua com o gitbug actions | [#30](https://github.com/ES2-UFPI/QuizTime/issues/30) | 5 | Lucas William |Não|
+| 12 - Professor | Mostrar simulador disponíveis  | [#29](https://github.com/ES2-UFPI/QuizTime/issues/29) | 4 | Rodrigo Borges | Sim | 
+| 8 - Integração Continua | Integração continua com o gitbug actions | [#30](https://github.com/ES2-UFPI/QuizTime/issues/30) | 5 | Lucas William |Sim|
 
 ### Avaliação do Desempenho
 |Membro | Avaliação | 
