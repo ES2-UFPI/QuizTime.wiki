@@ -120,7 +120,31 @@
 | Rodrigo Borges |  | 
 
 ### Sprint Review
----
+
+#### Planejado
+* Criar questões, resposta e layout 
+* Criar simulados por assuntos
+* Modificar layout da Home Page
+* Links para simulados
+* Acesso para professor e para Aluno
+* Otimizar layout de questões por assunto
+* Validação de aluno e professor
+* Testes com RSPEC 
+* Visualizar respostas apenas quando autenticado
+* Implementar um seed para preencher o banco de dados
+* Otimizar Layout do professor 
+* Mostrar simulador disponíveis
+* Integração continua com o gitbug actions
+
+#### Implementado
+* Criar questões, resposta e layout.
+* Criar simulados por assuntos.
+* Links para simulados.
+* Acesso para professor e para Aluno.
+* Otimizar layout de questões por assunto.
+* Testes com RSPEC.
+* Mostrar simulador disponíveis.
+* Integração continua com o gitbug actions.
 ### 3º Iteração
 ...
 
