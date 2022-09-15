@@ -98,7 +98,7 @@
 | ----------- | ------------------- | ------------------- | ------------- | ------------ | ------------| 
 | 8 - Questões | criar questões, resposta e layout | [#18](https://github.com/ES2-UFPI/QuizTime/issues/18) | 1 | Samuel Borges |Sim|
 | 9 - Simulados| Criar simulados por assuntos  | [#19](https://github.com/ES2-UFPI/QuizTime/issues/19) | 2 | Alison Luiz | Sim | 
-| 15 - Home Page | Modificar layout da Home Page | [#20](https://github.com/ES2-UFPI/QuizTime/issues/20)| 10 | ? | Não | 
+| 15 - Home Page | Modificar layout da Home Page | [#20](https://github.com/ES2-UFPI/QuizTime/issues/20)| 10 | ? | Sim | 
 | 9 - Simulados | Links para simulados | [#21](https://github.com/ES2-UFPI/QuizTime/issues/21) | 2 | Samuel Borges | Sim | 
 | 16 - Home Page | Acesso para professor e para Aluno | [#22](https://github.com/ES2-UFPI/QuizTime/issues/22) | 8 | Gabriel Sousa | Sim |
 | 20 - Questões | otimizar layout de questões por assunto | [#23](https://github.com/ES2-UFPI/QuizTime/issues/23) | 5 | Gabriel Sousa | Sim | 
