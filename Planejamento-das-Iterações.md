@@ -112,14 +112,24 @@
 
 ### Avaliação do Desempenho
 |Membro | Avaliação | 
-| ----------- | ------------------- | 
-| Lucas William |  1,15 | 
-| Samuel Borges |  1,15 | 
+| ----------- | ------------------- |
+| Lucas William |  1,15 |
+| Samuel Borges |  1,15 |
 | Gabriel Rodrigues |  0,5 | 
-| Alison Luiz |  1,1 | 
+| Alison Luiz |  1,1 |
 | Rodrigo Borges |  1,1 | 
 
 ### Sprint Review
+
+### Testes
+### Os testes foram realizados por meio da gem [RSpec](https://rubydoc.info/gems/rspec-rails/file/README.md)
+|Membro | Teste Realizado/issue| 
+| ----------- | ------------------- |
+| Lucas William |  [Usuário é valido](https://github.com/ES2-UFPI/QuizTime/issues/25)|
+| Samuel Borges |  [Subject é valido](https://github.com/ES2-UFPI/QuizTime/pull/42)|
+| Gabriel Rodrigues |  [first_name está presente](https://github.com/ES2-UFPI/QuizTime/issues/25) |
+| Alison Luiz |  [last_name está presente](https://github.com/ES2-UFPI/QuizTime/issues/25) |
+| Rodrigo Borges |  [email é não nulo](https://github.com/ES2-UFPI/QuizTime/issues/25) |
 
 #### Planejado
 * Criar questões, resposta e layout 
