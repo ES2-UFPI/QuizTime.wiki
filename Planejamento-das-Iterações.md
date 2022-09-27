@@ -160,9 +160,9 @@
 | Descrição | Valor |
 | ----------- | -------------------|
 | Data de Início | 27/09/2022 |
-| Data de término| ? |
+| Data de término| 06/10/2022 |
 | Total de Pontos| 27 |
-| Duração | ? dias |
+| Duração | 10 dias |
 | Líder | [Rodrigo Borges](https://github.com/r-borgess) |
 
 ###  Papéis
