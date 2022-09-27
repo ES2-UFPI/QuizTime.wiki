@@ -155,7 +155,45 @@
 * Testes com RSPEC.
 * Mostrar simulador disponíveis.
 * Integração continua com o gitbug actions.
-### 3º Iteração
-...
+### 3ª Iteração
+
+| Descrição | Valor |
+| ----------- | -------------------|
+| Data de Início | 27/09/2022 |
+| Data de término| ? |
+| Total de Pontos| 27 |
+| Duração | ? dias |
+| Líder | [Rodrigo Borges](https://github.com/r-borgess) |
+
+###  Papéis
+| Papel | Nome |
+| ----------- | -------------------|
+| Desenvolvedor e avaliador | Lucas William | 
+| Desenvolvedor e avaliador | Samuel Borges | 
+| Desenvolvedor e avaliador | Gabriel Rodrigues | 
+| Desenvolvedor e avaliador | Alison Luiz | 
+| Desenvolvedor e avaliador | Rodrigo Borges | 
+
+### História planejada do sprint
+
+|Item do PB | Atividade | Issue | Pontos | Responsável | Finalizado|
+| ----------- | ------------------- | ------------------- | ------------- | ------------ | ------------| 
+| 7 - Questões | validação de aluno e professor | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  5 | ? | Não | 
+| 21 - Aluno | Adicionar foto de perfil por meio do Active Storage | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  7 | ? | Não | 
+| 22 - Aluno | Estatísticas do aluno | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  5 | ? | Não | 
+| 23 - Professor | Estatísticas do professor | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  5 | ? | Não | 
+| 24 - Testes | Testes com Rspec | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  5 | ? | Não | 
+
+### Avaliação do Desempenho
+|Membro | Avaliação | 
+| ----------- | ------------------- |
+| Lucas William |  ? |
+| Samuel Borges |  ? |
+| Gabriel Rodrigues |  ? | 
+| Alison Luiz |  ? |
+| Rodrigo Borges |  ? | 
+
+
+
 
 
