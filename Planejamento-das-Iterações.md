@@ -179,10 +179,10 @@
 |Item do PB | Atividade | Issue | Pontos | Responsável | Finalizado|
 | ----------- | ------------------- | ------------------- | ------------- | ------------ | ------------| 
 | 7 - Questões | validação de aluno e professor | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  5 | ? | Não | 
-| 21 - Aluno | Adicionar foto de perfil por meio do Active Storage | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  7 | ? | Não | 
-| 22 - Aluno | Estatísticas do aluno | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  5 | ? | Não | 
-| 23 - Professor | Estatísticas do professor | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  5 | ? | Não | 
-| 24 - Testes | Testes com Rspec | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  5 | ? | Não | 
+| 21 - Aluno | Adicionar foto de perfil por meio do Active Storage | [#44](https://github.com/ES2-UFPI/QuizTime/issues/44) |  7 | ? | Não | 
+| 22 - Aluno | Estatísticas do aluno | [#45](https://github.com/ES2-UFPI/QuizTime/issues/45) |  5 | ? | Não | 
+| 23 - Professor | Estatísticas do professor | [#46](https://github.com/ES2-UFPI/QuizTime/issues/46) |  5 | ? | Não | 
+| 24 - Testes | Testes com Rspec | [#47](https://github.com/ES2-UFPI/QuizTime/issues/47) |  5 | ? | Não | 
 
 ### Avaliação do Desempenho
 |Membro | Avaliação | 
