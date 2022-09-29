@@ -184,6 +184,7 @@
 | 23 - Professor | Estatísticas do professor | [#46](https://github.com/ES2-UFPI/QuizTime/issues/46) |  5 | Alison Luiz | Não | 
 | 24 - Testes | Testes com Rspec | [#47](https://github.com/ES2-UFPI/QuizTime/issues/47) |  5 | ? | Não | 
 | 25 - Deploy | Deploy app no Heroku | [#48](https://github.com/ES2-UFPI/QuizTime/issues/48) |  5 | Lucas William | Não | 
+| 26 - Aluno | Incluir Páginal inicial do perfil do usuário | [#49](https://github.com/ES2-UFPI/QuizTime/issues/49) |  8 | Gabriel Sousa | Não | 
 
 ### Avaliação do Desempenho
 |Membro | Avaliação | 
