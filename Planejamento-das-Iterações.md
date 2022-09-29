@@ -183,7 +183,7 @@
 | 22 - Aluno | Estatísticas do aluno | [#45](https://github.com/ES2-UFPI/QuizTime/issues/45) |  5 | Rodrigo Borges | Não | 
 | 23 - Professor | Estatísticas do professor | [#46](https://github.com/ES2-UFPI/QuizTime/issues/46) |  5 | Alison Luiz | Não | 
 | 24 - Testes | Testes com Rspec | [#47](https://github.com/ES2-UFPI/QuizTime/issues/47) |  5 | ? | Não | 
-| 25 - Deploy | Deploy app no Heroku | [#47](https://github.com/ES2-UFPI/QuizTime/issues/48) |  5 | Lucas William | Não | 
+| 25 - Deploy | Deploy app no Heroku | [#48](https://github.com/ES2-UFPI/QuizTime/issues/48) |  5 | Lucas William | Não | 
 
 ### Avaliação do Desempenho
 |Membro | Avaliação | 
