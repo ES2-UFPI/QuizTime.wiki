@@ -178,13 +178,13 @@
 
 |Item do PB | Atividade | Issue | Pontos | Responsável | Finalizado|
 | ----------- | ------------------- | ------------------- | ------------- | ------------ | ------------| 
-| 7 - Questões | validação de aluno e professor | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  5 | Gabriel Sousa | Não | 
-| 21 - Aluno | Adicionar foto de perfil por meio do Active Storage | [#44](https://github.com/ES2-UFPI/QuizTime/issues/44) |  7 | ? | Não | 
-| 22 - Aluno | Estatísticas do aluno | [#45](https://github.com/ES2-UFPI/QuizTime/issues/45) |  5 | Rodrigo Borges | Não | 
-| 23 - Professor | Estatísticas do professor | [#46](https://github.com/ES2-UFPI/QuizTime/issues/46) |  5 | Alison Luiz | Não | 
-| 24 - Testes | Testes com Rspec | [#47](https://github.com/ES2-UFPI/QuizTime/issues/47) |  5 | ? | Não | 
-| 25 - Deploy | Deploy app no Heroku | [#48](https://github.com/ES2-UFPI/QuizTime/issues/48) |  5 | Lucas William | Não | 
-| 26 - Aluno | Incluir Páginal inicial do perfil do usuário | [#49](https://github.com/ES2-UFPI/QuizTime/issues/49) |  8 | Gabriel Sousa | Não | 
+| 7 - Questões | validação de aluno e professor | [#24](https://github.com/ES2-UFPI/QuizTime/issues/24) |  5 | Gabriel Sousa | Sim | 
+| 21 - Aluno | Adicionar foto de perfil por meio do Active Storage | [#44](https://github.com/ES2-UFPI/QuizTime/issues/44) |  7 | Samuel Borges | Sim | 
+| 22 - Aluno | Estatísticas do aluno | [#45](https://github.com/ES2-UFPI/QuizTime/issues/45) |  5 | Rodrigo Borges | Sim | 
+| 23 - Professor | Estatísticas do professor | [#46](https://github.com/ES2-UFPI/QuizTime/issues/46) |  5 | Alison Luiz | Sim | 
+| 24 - Testes | Testes com Rspec | [#47](https://github.com/ES2-UFPI/QuizTime/issues/47) |  5 | Todos | Não | 
+| 25 - Deploy | Deploy app no Heroku | [#48](https://github.com/ES2-UFPI/QuizTime/issues/48) |  5 | Lucas William | Sim | 
+| 26 - Aluno | Incluir Páginal inicial do perfil do usuário | [#49](https://github.com/ES2-UFPI/QuizTime/issues/49) |  8 | Gabriel Sousa | Sim | 
 
 ### Avaliação do Desempenho
 |Membro | Avaliação | 
