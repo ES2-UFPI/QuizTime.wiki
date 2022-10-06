@@ -215,6 +215,12 @@
 | Alison Luiz |  ?|
 | Rodrigo Borges |  ? |
 
+### Padrôes de projeto
+|Padrão de projeto | Onde foi usado ?| 
+| ----------- | ------------------- |
+| MVC | Arquitetura do projeto |
+
+
 
 
 
