@@ -200,7 +200,7 @@
 ### Os testes foram realizados por meio da gem [RSpec](https://rubydoc.info/gems/rspec-rails/file/README.md)
 |Membro | Teste Realizado/issue| 
 | ----------- | ------------------- |
-| Lucas William |  ?|
+| Lucas William |  [Senha é presente no admin](https://github.com/ES2-UFPI/QuizTime/pull/65)|
 | Samuel Borges |  [Subject é presente](https://github.com/ES2-UFPI/QuizTime/pull/60)|
 | Gabriel Rodrigues |  ? |
 | Alison Luiz |  ? |
@@ -209,8 +209,8 @@
 ### Refactoring
 |Membro | Teste Realizado/issue| 
 | ----------- | ------------------- |
-| Lucas William |  ?|
-| Samuel Borges |  [refactoring do model user](https://github.com/ES2-UFPI/QuizTime/issues/57)|
+| Lucas William |  [refactoring do model admin statistic](https://github.com/ES2-UFPI/QuizTime/issues/62)|
+| Samuel Borges |  [refactoring do model user statistic](https://github.com/ES2-UFPI/QuizTime/issues/57)|
 | Gabriel Rodrigues |  ? |
 | Alison Luiz |  ?|
 | Rodrigo Borges |  ? |
