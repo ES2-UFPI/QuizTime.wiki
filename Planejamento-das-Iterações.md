@@ -220,6 +220,18 @@
 | ----------- | ------------------- |
 | MVC | Arquitetura do projeto |
 
+### Avaliação do Desempenho
+|Membro | Avaliação | 
+| ----------- | ------------------- |
+| Lucas William |  0.8 |
+| Samuel Borges |  1,8 |
+| Gabriel Rodrigues |  0.8 |
+| Alison Luiz |  0.8 |
+| Rodrigo Borges |  0.8 |
+
+### Sprint Review
+
+
 
 
 
