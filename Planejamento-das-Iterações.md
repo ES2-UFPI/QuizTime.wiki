@@ -203,8 +203,8 @@
 | Lucas William |  [Senha é presente no admin](https://github.com/ES2-UFPI/QuizTime/pull/65)|
 | Samuel Borges |  [Subject é presente](https://github.com/ES2-UFPI/QuizTime/pull/60)|
 | Gabriel Rodrigues |  [Verificação email do administrador](https://github.com/ES2-UFPI/QuizTime/pull/69)|
-| Alison Luiz |  ? |
-| Rodrigo Borges |  ? |
+| Alison Luiz |  [?](https://github.com/ES2-UFPI/QuizTime/issues/47) |
+| Rodrigo Borges |  [?](https://github.com/ES2-UFPI/QuizTime/issues/47) |
 
 ### Refactoring
 |Membro | Refactoring/issue| 
