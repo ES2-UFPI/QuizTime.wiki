@@ -207,7 +207,7 @@
 | Rodrigo Borges |  ? |
 
 ### Refactoring
-|Membro | Teste Realizado/issue| 
+|Membro | Refactoring/issue| 
 | ----------- | ------------------- |
 | Lucas William |  [refactoring do model admin statistic](https://github.com/ES2-UFPI/QuizTime/issues/62)|
 | Samuel Borges |  [refactoring do model user statistic](https://github.com/ES2-UFPI/QuizTime/issues/57)|
