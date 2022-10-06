@@ -190,11 +190,11 @@
 ### Avaliação do Desempenho
 |Membro | Avaliação | 
 | ----------- | ------------------- |
-| Lucas William |  ? |
-| Samuel Borges |  ? |
-| Gabriel Rodrigues |  ? | 
-| Alison Luiz |  ? |
-| Rodrigo Borges |  ? | 
+| Lucas William |  1.1 |
+| Samuel Borges |  1,8 |
+| Gabriel Rodrigues |  1.1 |
+| Alison Luiz |  0.5 |
+| Rodrigo Borges |  0.5 |
 
 ### Testes
 ### Os testes foram realizados por meio da gem [RSpec](https://rubydoc.info/gems/rspec-rails/file/README.md)
@@ -219,15 +219,6 @@
 |Padrão de projeto | Onde foi usado ?| 
 | ----------- | ------------------- |
 | MVC | Arquitetura do projeto |
-
-### Avaliação do Desempenho
-|Membro | Avaliação | 
-| ----------- | ------------------- |
-| Lucas William |  1.1 |
-| Samuel Borges |  1,8 |
-| Gabriel Rodrigues |  1.1 |
-| Alison Luiz |  0.5 |
-| Rodrigo Borges |  0.5 |
 
 ### Sprint Review
 #### Planejado
