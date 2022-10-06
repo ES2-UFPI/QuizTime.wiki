@@ -210,7 +210,7 @@
 |Membro | Teste Realizado/issue| 
 | ----------- | ------------------- |
 | Lucas William |  ?|
-| Samuel Borges |  ?|
+| Samuel Borges |  [refactoring do model user](https://github.com/ES2-UFPI/QuizTime/issues/57)|
 | Gabriel Rodrigues |  ? |
 | Alison Luiz |  ?|
 | Rodrigo Borges |  ? |
