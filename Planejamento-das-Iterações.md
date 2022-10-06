@@ -202,7 +202,7 @@
 | ----------- | ------------------- |
 | Lucas William |  [Senha é presente no admin](https://github.com/ES2-UFPI/QuizTime/pull/65)|
 | Samuel Borges |  [Subject é presente](https://github.com/ES2-UFPI/QuizTime/pull/60)|
-| Gabriel Rodrigues |  ? |
+| Gabriel Rodrigues |  [Verificação email do administrador](https://github.com/ES2-UFPI/QuizTime/pull/69)|
 | Alison Luiz |  ? |
 | Rodrigo Borges |  ? |
 
@@ -211,7 +211,7 @@
 | ----------- | ------------------- |
 | Lucas William |  [refactoring do model admin statistic](https://github.com/ES2-UFPI/QuizTime/issues/62)|
 | Samuel Borges |  [refactoring do model user statistic](https://github.com/ES2-UFPI/QuizTime/issues/57)|
-| Gabriel Rodrigues |  ? |
+| Gabriel Rodrigues |  [refactoring de renomeação de modulo](https://github.com/ES2-UFPI/QuizTime/issues/64)|
 | Alison Luiz |  ?|
 | Rodrigo Borges |  ? |
 
