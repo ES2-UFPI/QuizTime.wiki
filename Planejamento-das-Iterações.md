@@ -191,9 +191,9 @@
 |Membro | Avaliação | 
 | ----------- | ------------------- |
 | Lucas William |  1.1 |
-| Samuel Borges |  1,8 |
+| Samuel Borges |  1,5 |
 | Gabriel Rodrigues |  1.1 |
-| Alison Luiz |  0.5 |
+| Alison Luiz |  0.8 |
 | Rodrigo Borges |  0.5 |
 
 ### Testes
