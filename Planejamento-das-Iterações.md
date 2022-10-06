@@ -230,6 +230,23 @@
 | Rodrigo Borges |  0.8 |
 
 ### Sprint Review
+#### Planejado
+* Validações para aluno e para professor
+* Adicionar foto de perfil
+* Estatisticas relacionado ao Aluno
+* Estatisticas relacionado ao Professor
+* Testes com rspec
+* Deploy da aplicação no Heroku
+* Refactoring
+
+
+#### Implementado
+* Adicionar foto de perfil
+* Estatisticas relacionado ao Aluno
+* Estatisticas relacionado ao Professor
+* Testes com rspec
+* Deploy da aplicação no Heroku
+* Refactoring
 
 
 
