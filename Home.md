@@ -14,3 +14,9 @@ Welcome to the QuizTime wiki!
 * [Hello World Rails](https://drive.google.com/file/d/1xINAm0UQvi3ZjTVZfuZGr8ptt2QL2hKX/view?usp=sharing)
 ## Alison Luiz
 * [Instalação de gems](https://drive.google.com/file/d/1lrEZOzSfSAJzxNUMxM-4pgJZxRLwXmQU/view?usp=sharing)
+
+# APP
+
+A aplicação está disponível [aqui](https://tranquil-beyond-36104.herokuapp.com/)
+Para acessar como aluno basta criar uma conta.
+Para acessar como professor use: login: admin@admin.com, senha :123456
