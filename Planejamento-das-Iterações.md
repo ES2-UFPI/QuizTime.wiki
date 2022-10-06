@@ -223,11 +223,11 @@
 ### Avaliação do Desempenho
 |Membro | Avaliação | 
 | ----------- | ------------------- |
-| Lucas William |  0.8 |
+| Lucas William |  1.1 |
 | Samuel Borges |  1,8 |
-| Gabriel Rodrigues |  0.8 |
-| Alison Luiz |  0.8 |
-| Rodrigo Borges |  0.8 |
+| Gabriel Rodrigues |  1.1 |
+| Alison Luiz |  0.5 |
+| Rodrigo Borges |  0.5 |
 
 ### Sprint Review
 #### Planejado
