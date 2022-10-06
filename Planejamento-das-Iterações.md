@@ -200,20 +200,20 @@
 ### Os testes foram realizados por meio da gem [RSpec](https://rubydoc.info/gems/rspec-rails/file/README.md)
 |Membro | Teste Realizado/issue| 
 | ----------- | ------------------- |
-| Lucas William |  [Usuário é valido](https://github.com/ES2-UFPI/QuizTime/issues/25)|
-| Samuel Borges |  [Subject é valido](https://github.com/ES2-UFPI/QuizTime/pull/42)|
-| Gabriel Rodrigues |  [first_name está presente](https://github.com/ES2-UFPI/QuizTime/issues/25) |
-| Alison Luiz |  [last_name está presente](https://github.com/ES2-UFPI/QuizTime/issues/25) |
-| Rodrigo Borges |  [email é não nulo](https://github.com/ES2-UFPI/QuizTime/issues/25) |
+| Lucas William |  ?|
+| Samuel Borges |  [Subject é presente](https://github.com/ES2-UFPI/QuizTime/pull/60)|
+| Gabriel Rodrigues |  ? |
+| Alison Luiz |  ? |
+| Rodrigo Borges |  ? |
 
 ### Refactoring
 |Membro | Teste Realizado/issue| 
 | ----------- | ------------------- |
-| Lucas William |  [Usuário é valido](https://github.com/ES2-UFPI/QuizTime/issues/25)|
-| Samuel Borges |  [Subject é valido](https://github.com/ES2-UFPI/QuizTime/pull/42)|
-| Gabriel Rodrigues |  [first_name está presente](https://github.com/ES2-UFPI/QuizTime/issues/25) |
-| Alison Luiz |  [last_name está presente](https://github.com/ES2-UFPI/QuizTime/issues/25) |
-| Rodrigo Borges |  [email é não nulo](https://github.com/ES2-UFPI/QuizTime/issues/25) |
+| Lucas William |  ?|
+| Samuel Borges |  ?|
+| Gabriel Rodrigues |  ? |
+| Alison Luiz |  ?|
+| Rodrigo Borges |  ? |
 
 
 
